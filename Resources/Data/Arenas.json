@@ -1,55 +1,163 @@
 [
-    {
-        "$type": "ArenaRandomizer.IC.ArenaObject, ArenaRandomizer",
-        "name": "Arena-Crossroads_Aspids",
-        "objectName": "Battle Scene",
-        "fsmName": "Battle Control",
-        "sceneName": "Crossroads_08",
-        "sourceState": "Detect",
-        "sourceEvent": "START",
-        "vanillaState": "Wave 1",
-        "openState": "End",
-        "index": 2,
-        "x": 0.0,
-        "y": 0.0,
-        "logic": "Crossroads_08",
-        "logicOverrides": {},
-        "logicSubstitutions": {}
+  {
+    "$type": "ArenaRandomizer.IC.ArenaObject, ArenaRandomizer",
+    "name": "Arena-Crossroads_Aspids",
+    "objectName": "Battle Scene",
+    "fsmName": "Battle Control",
+    "sceneName": "Crossroads_08",
+    "sourceState": "Detect",
+    "sourceEvent": "START",
+    "vanillaState": "Wave 1",
+    "openState": "End",
+    "index": 2,
+    "x": 0.0,
+    "y": 0.0,
+    "logic": "Crossroads_08",
+    "logicOverrides": {},
+    "logicSubstitutions": {}
+  },
+  {
+    "$type": "ArenaRandomizer.IC.ArenaObject, ArenaRandomizer",
+    "name": "Arena-Glowing_Womb",
+    "objectName": "Battle Scene",
+    "fsmName": "Battle Control",
+    "sceneName": "Crossroads_22",
+    "sourceState": "Init",
+    "sourceEvent": "HIT",
+    "vanillaState": "Wave 1",
+    "openState": "End",
+    "index": 0,
+    "x": 0.0,
+    "y": 0.0,
+    "logic": "Crossroads_22[bot1] + (ANYCLAW | WINGS | BACKGROUNDPOGOS | ENEMYPOGOS)",
+    "logicOverrides": {
+      "Glowing_Womb": "ORIG + Arena-Glowing_Womb"
     },
-    {
-        "$type": "ArenaRandomizer.IC.ArenaObject, ArenaRandomizer",
-        "name": "Arena-Glowing_Womb",
-        "objectName": "Battle Scene",
-        "fsmName": "Battle Control",
-        "sceneName": "Crossroads_22",
-        "sourceState": "Init",
-        "sourceEvent": "HIT",
-        "vanillaState": "Wave 1",
-        "openState": "End",
-        "index": 0,
-        "x": 0.0,
-        "y": 0.0,
-        "logic": "Crossroads_22[bot1] + (ANYCLAW | WINGS | BACKGROUNDPOGOS | ENEMYPOGOS)",
-        "logicOverrides": {
-            "Glowing_Womb": "ORIG + Arena-Glowing_Womb"
-        },
-        "logicSubstitutions": {}
+    "logicSubstitutions": {}
+  },
+  {
+    "$type": "ArenaRandomizer.IC.ArenaObject, ArenaRandomizer",
+    "name": "Arena-Moss_Knight",
+    "objectName": "Battle Scene",
+    "fsmName": "Battle Control",
+    "sceneName": "Fungus1_32",
+    "sourceState": "Detect",
+    "sourceEvent": "START",
+    "vanillaState": "Start",
+    "openState": "End",
+    "index": 2,
+    "x": 0.0,
+    "y": 0.0,
+    "logic": "Fungus1_32[bot1] | Fungus1_32[left1] | Fungus1_32[top1]",
+    "logicOverrides": {},
+    "logicSubstitutions": {}
+  },
+  {
+    "$type": "ArenaRandomizer.IC.ArenaObject, ArenaRandomizer",
+    "name": "Arena-Shrumal_Ogres",
+    "objectName": "Battle Scene v2",
+    "fsmName": "Battle Control",
+    "sceneName": "Fungus2_05",
+    "sourceState": "Detect",
+    "sourceEvent": "START",
+    "vanillaState": "Start",
+    "openState": "End",
+    "index": 1,
+    "x": 0.0,
+    "y": 0.0,
+    "logic": "Fungus2_05[bot1] | Fungus2_05[right1]",
+    "logicOverrides": {
+      "Charm_Notch-Shrumal_Ogres": "ORIG + Arena-Shrumal_Ogres"
     },
-    {
-        "$type": "ArenaRandomizer.IC.ArenaObject, ArenaRandomizer",
-        "name": "Arena-Moss_Knight",
-        "objectName": "Battle Scene",
-        "fsmName": "Battle Control",
-        "sceneName": "Fungus1_32",
-        "sourceState": "Detect",
-        "sourceEvent": "START",
-        "vanillaState": "Start",
-        "openState": "End",
-        "index": 2,
-        "x": 0.0,
-        "y": 0.0,
-        "logic": "Fungus1_32[bot1] | Fungus1_32[left1] | Fungus1_32[top1]",
-        "logicOverrides": {},
-        "logicSubstitutions": {}
-    }
+    "logicSubstitutions": {}
+  },
+  {
+    "$type": "ArenaRandomizer.IC.ArenaObject, ArenaRandomizer",
+    "name": "Arena-Overgrown_Mound",
+    "objectName": "Battle Scene",
+    "fsmName": "Battle Control",
+    "sceneName": "Room_Fungus_Shaman",
+    "sourceState": "Init",
+    "sourceEvent": "HIT",
+    "vanillaState": "Wave 1",
+    "openState": "End",
+    "index": 1,
+    "x": 0.0,
+    "y": 0.0,
+    "logic": "Room_Fungus_Shaman[left1]",
+    "logicOverrides": {
+      "Geo_Rock-Overgrown_Mound": "ORIG + Arena-Overgrown_Mound",
+      "Howling_Wraiths": "ORIG + Arena-Overgrown_Mound"
+    },
+    "logicSubstitutions": {}
+  },
+  {
+    "$type": "ArenaRandomizer.IC.ArenaObject, ArenaRandomizer",
+    "name": "Arena-Petras",
+    "objectName": "Battle Scene",
+    "fsmName": "Battle Control",
+    "sceneName": "Fungus3_05",
+    "sourceState": "Init",
+    "sourceEvent": "HIT",
+    "vanillaState": "Wave 1",
+    "openState": "End",
+    "index": 0,
+    "x": 0.0,
+    "y": 0.0,
+    "logic": "",
+    "logicOverrides": {},
+    "logicSubstitutions": {}
+  },
+  {
+    "$type": "ArenaRandomizer.IC.ArenaObject, ArenaRandomizer",
+    "name": "Arena-Queen's_Gardens",
+    "objectName": "Battle Scene",
+    "fsmName": "Battle Control",
+    "sceneName": "Fungus3_10",
+    "sourceState": "Init",
+    "sourceEvent": "HIT",
+    "vanillaState": "Wave 1",
+    "openState": "End",
+    "index": 0,
+    "x": 0.0,
+    "y": 0.0,
+    "logic": "",
+    "logicOverrides": {},
+    "logicSubstitutions": {}
+  },
+  {
+    "$type": "ArenaRandomizer.IC.ArenaObject, ArenaRandomizer",
+    "name": "Arena-Love_Key",
+    "objectName": "Battle Scene",
+    "fsmName": "Battle Control",
+    "sceneName": "Fungus3_39",
+    "sourceState": "",
+    "sourceEvent": "",
+    "vanillaState": "",
+    "openState": "Open",
+    "index": 0,
+    "x": 0.0,
+    "y": 0.0,
+    "logic": "",
+    "logicOverrides": {
+      "Love_Key": "ORIG + Arena-Love_Key"
+    },
+    "logicSubstitutions": {}
+  }
 ]
+//zote
+//city toll bench
+//king's station
+//sanctum entrance
+//city guarded grub
+//spire grub
+//spire lever
+//waterways cornifer
+//isma's grove
+//basin pale ore
+//palace outside
+//palace entrance
+//path of pain
+
+//pale lurker?
+//cloth?
